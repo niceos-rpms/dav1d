@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "dav1d-1.5.3.tar.bz2",
+      "gost12": "63b1c9797bb09fdf75f0258d187cb16f564504524898127eb44742e5b45dad72",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "dav1d-1.5.3.tar.bz2",
+      "remote_url": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.3/dav1d-1.5.3.tar.bz2",
+      "sha256": "e099f53253f6c247580c554d53a13f1040638f2066edc3c740e4c2f15174ce22",
+      "size": 1217030,
+      "token": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.3/dav1d-1.5.3.tar.bz2",
+      "wanted": "dav1d-1.5.3.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "dav1d",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.3-1",
+    "name": "dav1d",
+    "release": "1",
+    "version": "1.5.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "dav1d.spec",
+    "gost12": "8dc47f5893de7c54c72a08082c4d57041af42d779cec4bbfc62ef93ba12eddb2",
+    "preprocessed_sha256": "49802d0ae34e0da4af8aaaed2728f13c8637e7c779280e7d2670c30fd2b23260",
+    "sha256": "3bb56d06649432819d373d40f565c261173ae49c151018b3becaddd09501f7fa"
+  }
+}

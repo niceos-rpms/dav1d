@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:dav1d:dav1d:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "meson >= 0.49.0",
+      "nasm >= 2.14",
+      "pkgconfig(libxxhash)"
+    ],
+    "Requires": [
+      "libdav1d(x86-64) = 1.5.3-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/dav1d@1.5.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "034a017b2051576860a6e4877a7387b11f69e382f2c8fc02fa08fac74e3bcf92",
+  "metadata_format": 2,
+  "package_dir": "dav1d",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/dav1d.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "dav1d-1.5.3.tar.bz2",
+        "gost12": "63b1c9797bb09fdf75f0258d187cb16f564504524898127eb44742e5b45dad72",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "dav1d-1.5.3.tar.bz2",
+        "remote_url": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.3/dav1d-1.5.3.tar.bz2",
+        "sha256": "e099f53253f6c247580c554d53a13f1040638f2066edc3c740e4c2f15174ce22",
+        "size": 1217030,
+        "token": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.3/dav1d-1.5.3.tar.bz2",
+        "wanted": "dav1d-1.5.3.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.5.3-1",
+    "gost12": "8dc47f5893de7c54c72a08082c4d57041af42d779cec4bbfc62ef93ba12eddb2",
+    "license": "BSD-2-Clause AND ISC",
+    "name_tag": "dav1d",
+    "preprocessed_sha256": "49802d0ae34e0da4af8aaaed2728f13c8637e7c779280e7d2670c30fd2b23260",
+    "release": "1",
+    "sha256": "3bb56d06649432819d373d40f565c261173ae49c151018b3becaddd09501f7fa",
+    "summary": "Open-source AV1 decoder",
+    "url": "https://code.videolan.org/videolan/dav1d",
+    "version": "1.5.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "code.videolan.org"
+    ]
+  }
+}
